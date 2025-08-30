@@ -17,9 +17,9 @@ import de.articdive.jnoise.generators.noise_parameters.simplex_variants.Simplex4
 import de.articdive.jnoise.generators.noisegen.constant.ConstantNoiseGenerator;
 import de.articdive.jnoise.generators.noisegen.opensimplex.FastSimplexNoiseGenerator;
 import de.articdive.jnoise.generators.noisegen.opensimplex.SuperSimplexNoiseGenerator;
-import de.articdive.jnoise.generators.noisegen.perlin.PerlinNoiseGenerator;
+import de.articdive.jnoise.generators.noisegen.perlin.PerlinNoiseGenerator;/*
 import de.articdive.jnoise.generators.noisegen.random.gaussian.GaussianWhiteNoiseGenerator;
-import de.articdive.jnoise.generators.noisegen.random.white.WhiteNoiseGenerator;
+*/import de.articdive.jnoise.generators.noisegen.random.white.WhiteNoiseGenerator;
 import de.articdive.jnoise.generators.noisegen.value.ValueNoiseGenerator;
 import de.articdive.jnoise.generators.noisegen.worley.WorleyNoiseGenerator;
 import de.articdive.jnoise.generators.noisegen.worley.WorleyNoiseResult;
@@ -341,6 +341,7 @@ public class JNoise implements NoiseSource {
         public JNoiseBuilder<?> white(WhiteNoiseGenerator generator) {
             return setNoiseSource(generator);
         }
+/*
 
         public JNoiseBuilder<?> gaussianWhite(long seed) {
             return setNoiseSource(GaussianWhiteNoiseGenerator.newBuilder().setSeed(seed).build());
@@ -353,6 +354,7 @@ public class JNoise implements NoiseSource {
         public JNoiseBuilder<?> gaussianWhite(GaussianWhiteNoiseGenerator generator) {
             return setNoiseSource(generator);
         }
+*/
 
         public JNoiseBuilder<WorleyNoiseResult> worley(long seed, DistanceFunction distanceFunction, IntToLongFunction fpFunction) {
             this.source = WorleyNoiseGenerator.newBuilder().setSeed(seed).setDistanceFunction(distanceFunction).setFeaturePointAmountFunction(fpFunction).build();

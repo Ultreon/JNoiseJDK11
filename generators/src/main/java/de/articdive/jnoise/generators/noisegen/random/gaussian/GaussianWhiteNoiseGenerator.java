@@ -1,3 +1,4 @@
+/*
 package de.articdive.jnoise.generators.noisegen.random.gaussian;
 
 import de.articdive.jnoise.core.api.noisegen.SeededNoiseGenerator;
@@ -7,12 +8,14 @@ import org.jspecify.annotations.NullMarked;
 
 import java.util.Random;
 
+*/
 /**
  * There are no bounds on this implementation (Asymptotes on both sides of a gaussian distribution).
  * It is recommended to use a clamp.
  *
  * @author Articdive
- */
+ *//*
+
 @NullMarked
 public final class GaussianWhiteNoiseGenerator implements SeededNoiseGenerator {
     private final long seed;
@@ -92,18 +95,22 @@ public final class GaussianWhiteNoiseGenerator implements SeededNoiseGenerator {
         return seed;
     }
 
-    /**
+    */
+/**
      * Gets a {@link GaussianWhiteNoiseBuilder} to build a {@link GaussianWhiteNoiseGenerator}.
      *
      * @return {@link GaussianWhiteNoiseBuilder}.
-     */
+     *//*
+
     public static GaussianWhiteNoiseBuilder newBuilder() {
         return new GaussianWhiteNoiseBuilder();
     }
 
-    /**
+    */
+/**
      * Builder for the {@link GaussianWhiteNoiseGenerator}.
-     */
+     *//*
+
     @NullMarked
     public static final class GaussianWhiteNoiseBuilder implements NoiseSourceBuilder {
         private long seed = 1729;
@@ -116,34 +123,40 @@ public final class GaussianWhiteNoiseGenerator implements SeededNoiseGenerator {
 
         }
 
-        /**
+        */
+/**
          * Sets the seed for the {@link GaussianWhiteNoiseGenerator}.
          *
          * @param seed the new seed for the {@link GaussianWhiteNoiseGenerator}.
          * @return {@link GaussianWhiteNoiseBuilder} this
-         */
+         *//*
+
         public GaussianWhiteNoiseGenerator.GaussianWhiteNoiseBuilder setSeed(long seed) {
             this.seed = seed;
             return this;
         }
 
-        /**
+        */
+/**
          * Sets the mean for the gaussian distribution in the {@link GaussianWhiteNoiseGenerator}
          *
          * @param mean the new mean for the {@link GaussianWhiteNoiseGenerator}
          * @return {@link GaussianWhiteNoiseBuilder} this
-         */
+         *//*
+
         public GaussianWhiteNoiseBuilder setMean(double mean) {
             this.mean = mean;
             return this;
         }
 
-        /**
+        */
+/**
          * Sets the standard deviation for the gaussian distribution in the {@link GaussianWhiteNoiseGenerator}
          *
          * @param stddev the new standard deviation for the {@link GaussianWhiteNoiseGenerator}
          * @return {@link GaussianWhiteNoiseBuilder} this
-         */
+         *//*
+
         public GaussianWhiteNoiseBuilder setStandardDeviation(double stddev) {
             this.stddev = stddev;
             return this;
@@ -155,3 +168,4 @@ public final class GaussianWhiteNoiseGenerator implements SeededNoiseGenerator {
         }
     }
 }
+*/
